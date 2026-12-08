@@ -48,14 +48,7 @@ cynical_socialists = {
 	}
 
 	allow = {
-		is_country_type = default
-		is_pacifist = no
-		is_socialism = yes
-		OR = {
-			is_industrial = yes
-			is_authoritarian = yes
-			has_trait = "trait_decadent"
-		}
+		is_valid_cynical_socialists = yes
 	}
 
 	weight_modifier = {
@@ -157,13 +150,7 @@ humble_cooperative = {
 	}
 
 	allow = {
-		is_country_type = default
-		is_socialism = yes
-		NOR = {
-			is_militarist = yes
-			is_xenophobe = yes
-		}
-		NOT = { has_murderous_civic_or_origin = yes }
+		is_valid_humble_cooperative = yes
 	}
 
 	weight_modifier = {

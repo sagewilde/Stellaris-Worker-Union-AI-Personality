@@ -4,8 +4,16 @@ has_megaunion_ai_personalities = { always = yes }
 
 ### Vanilla Overwrites
 is_megacorp = {
-	has_authority = auth_corporate
-	is_capitalism = yes
+	AND = {
+		has_authority = auth_corporate
+		OR = {
+			is_capitalism = yes
+			AND = {
+				NOT = { has_valid_civic = civic_worker_coop }
+				has_ecc_classic = no
+			}
+		}
+	}
 }
 
 has_corporate_government = {
@@ -18,8 +26,16 @@ has_corporate_government = {
 # Unions
 
 is_megaunion = {
-	has_authority = auth_corporate
-	is_socialism = yes
+	AND = {
+		has_authority = auth_corporate
+		OR = {
+			is_socialism = yes
+			AND = {
+				has_valid_civic = civic_worker_coop
+				has_ecc_classic = no
+			}
+		}
+	}
 }
 
 is_socialist_government = {
